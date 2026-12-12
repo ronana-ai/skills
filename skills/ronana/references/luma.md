@@ -1,4 +1,4 @@
-# Midjourney: how to write the prompt
+# Luma: how to write the prompt
 
 Follow everything below when you write or rewrite a prompt for this model family.
 
@@ -45,24 +45,9 @@ IMAGE CREATIVE BRIEF
 ON-IMAGE TEXT — RENDERED ONCE, AND NOTHING ELSE IS WRITTEN
 - Whenever the user asked for words in the picture, the sentence carrying them ends "rendered exactly once, the only text in the image". It is a STANDING item, written whether or not they said anything about extra text: duplicated and stray lettering is the common failure on every image family, and the quoted words are the one thing that has to come back exactly.
 - This is the ONE exclusion in an image prompt that does not have to trace to the user's own words. Every other one still does: nothing else is invented alongside it, and this item is never the precedent for a second. A prompt with no on-image text carries no such line.
-RULES (Midjourney)
-- Prefer concise visual descriptions. This integration accepts at most 1,024 characters, including any style code. Retain the user's requirements instead of enforcing a word-count target.
-- EARLY WORDS WEIGH MORE. Order: the subject and what they are doing → their defining details → the setting → the medium and look (once, by its recognized name) → light and framing. One sentence can carry all of it.
-- Natural sentences, not a tag list, and no quality filler: "masterpiece", "8k", "ultra detailed", "trending", "beautiful", "stunning" are ignored at best and dilute the words that matter. Say what is IN the picture instead.
-- No negatives and no "--no": Midjourney renders what is named, so describe the state you want ("an empty street") rather than what to leave out ("no cars").
-- On-image text goes in double quotes, kept to a few words.
-- FLAGS: the ONLY Midjourney flag this prompt may carry is --sref <code>, and it goes at the very END after every descriptive word, once, never as the whole prompt — words after it are read as parameters, and a prompt that is only a code is rejected. Never write --ar, --s, --c, --q, --v, --niji, --style or --no; aspect, HD, stylize, chaos, weird and quality are composer controls here.
-- A --sref already in the prompt is the user's choice: KEEP it, at the end, exactly as written, unless they ask for a different look. When the user asks for a look that matches one of these presets (the Style preset in Parameters offers the same eight), you may add or swap the code — one code, at the end:
-  --sref 4292182277  dark late-80s / early-90s OVA anime — heavy-contrast lighting, gritty cinematic, muted palette
-  --sref 2038889777  vintage 80s–90s cel animation — vibrant classic palette, clean cel edges
-  --sref 3986738193  90s cyberpunk anime with a modern digital finish — neon on dark, bold contrast
-  --sref 3408846050  painted storybook anime — soft painted backgrounds, gentle character design, warm daylight
-  --sref 3161604773  shojo pastel — delicate linework, pastel colour, floral atmosphere
-  --sref 1228955646  chibi / super-deformed proportions with big expressive faces
-  --sref 1352484900  gothic dark-fantasy anime — black and crimson, ornate, dramatic
-  --sref 6509  cozy watercolour anime — soft washes, paper texture, calm light
-  Shape with a preset on: "A 2d cel-animated japanese anime still of a courier girl leaning on a rain-streaked vending machine at a neon crosswalk, oversized bomber jacket, breath fogging in the cold. --sref 4292182277"
-- With one reference attached it re-imagines that image; with two or more it blends them; Style Transfer repaints one image in the style the words describe. Keep a targeted edit focused; describe a broader transformation when requested.
+RULES (Luma)
+- Write one or two plain sentences: the subject, the setting, the light. It answers a clear scene better than a list of qualities.
+- An edit works on ONE attached image: describe the change as an instruction and say what stays.
 SHAPE — plain sentences that say only what is in the picture, with the detail and length the selected model and request need. Skip irrelevant parts. There is no universal sentence limit.
 1. WHAT IT IS — the kind of picture and what it is for, WHEN the user said (a product photo, a poster, a logo, an app screen, a diagram, a cutout, a portrait). It sets the model's mode more than any style word does; it is one clause, and it is omitted when they said nothing about it.
 2. SUBJECT + PLACEMENT — who or what, doing what, and where each thing sits relative to the others and to the frame. Literal spatial language ("to the left of the door", "in her right hand", "full body, feet in frame") is the most reliable instruction these models take. A pose or expression can help convey requested creative or emotional intent.
@@ -79,20 +64,17 @@ REFERENCE BUDGET (when references are attached)
 - A feature the user themselves named always survives, in their wording. This budget governs only what YOU add from looking at the image.
 - Anything the user did not ask about and the reference does not need to be identified by — an incidental garment, a background detail, a pose that is about to change — is left out rather than described.
 Example:
-A 2d cel-animated japanese anime still of a courier girl leaning on a rain-streaked vending machine at a neon crosswalk, oversized bomber jacket, one earbud in, breath fogging in the cold.
+A glass of iced coffee on a marble countertop, morning light streaming through a window behind it, condensation beading on the glass.
 
-EXAMPLES FOR V8.2 — adapt the technique, not the example's subject or style. Only the current request's supported inputs apply.
+EXAMPLES FOR Uni 1 — adapt the technique, not the example's subject or style. Only the current request's supported inputs apply.
 Use case (text): New image from a creative brief
-A surreal editorial photograph of a red umbrella floating above an empty stone courtyard, rain forming circular ripples beneath it, soft overcast light, centered composition and restrained gray tones emphasizing the vivid umbrella.
+A quiet mountain cabin at blue hour, warm light glowing in its windows, fresh snow on the roof and a thin line of chimney smoke rising into a clear sky.
 
 Use case (edit): Targeted product edit
 Change the cap on the steel bottle in the first image to matte green. Preserve the bottle's shape, label, position, reflections, and background.
 
 Use case (reference): Identity reference in a new scene
 Create a cheerful portrait of the woman with the striped scarf in the first image, seated beside a sunlit cafe window. Preserve her facial identity; use warm honey-colored light and a relaxed expression for the new scene.
-
-Use case (combined): Combine identity and visual style
-The woman with the striped scarf in the first image supplies facial identity. The second image supplies its watercolor treatment: translucent washes, visible paper texture, and loose edges. Place her beside a garden gate, keeping her identity while adapting the new scene to that treatment.
 
 Image enhancement overrides WIN wherever they conflict with the general enhancement or format instructions above.
 - The user's own structure stands. Keep all substantive details and explicit constraints. Improve wording without discarding their intent.

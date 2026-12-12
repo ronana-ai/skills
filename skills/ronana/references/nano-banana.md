@@ -69,7 +69,7 @@ REFERENCE BUDGET (when references are attached)
 Example:
 A raw documentary photograph of a beekeeper lifting a laden frame from a hive, mesh veil down and canvas gloves on, a weathered barn behind and the treeline at the horizon.
 
-EXAMPLES FOR Standard — adapt the technique, not the example's subject or style. Only the current request's supported inputs apply.
+EXAMPLES FOR 3 — adapt the technique, not the example's subject or style. Only the current request's supported inputs apply.
 Use case (text): New image from a creative brief
 A whimsical flat vector illustration of a fox running a tiny flower shop inside a hollow tree. Rounded silhouettes, peach and mint colors, broad leaves framing the doorway, and warm light make the shop feel welcoming.
 

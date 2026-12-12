@@ -1,6 +1,6 @@
 ---
 name: ronana
-description: Make and edit images and videos with Ronana (Seedance, Kling, Veo, Nano Banana, GPT Image, Midjourney and more), upscale video, and organize the results, from the terminal. Use when the user asks to generate, edit, animate or upscale an image or video with Ronana, or to write a prompt for one of those models.
+description: Make and edit images and videos with Ronana (Seedance, Kling, Veo, Nano Banana, GPT Image and more), upscale video, and organize the results, from the terminal. Use when the user asks to generate, edit, animate or upscale an image or video with Ronana, or to write a prompt for one of those models.
 ---
 
 # Ronana
@@ -37,6 +37,7 @@ Before writing a prompt, read the guide for the model's family. It is the same b
 
 | Family | Kind | Guide |
 | --- | --- | --- |
+| Bach | video | `references/bach.md` |
 | FLUX | image | `references/flux.md` |
 | FLUX 3 | video | `references/flux-3.md` |
 | Gemini Omni | video | `references/gemini-omni.md` |
@@ -45,14 +46,23 @@ Before writing a prompt, read the guide for the model's family. It is the same b
 | Grok Imagine | video | `references/grok-imagine.md` |
 | Grok Video | video | `references/grok-video.md` |
 | Happy Horse | video | `references/happy-horse.md` |
+| HappyWan | video | `references/happywan.md` |
+| HiDream | image | `references/hidream.md` |
+| Ideogram | image | `references/ideogram.md` |
 | Kling | video | `references/kling.md` |
-| Midjourney | image | `references/midjourney.md` |
+| Kling Image | image | `references/kling-image.md` |
+| Krea | image | `references/krea.md` |
+| Luma | image | `references/luma.md` |
+| MAGI | video | `references/magi.md` |
+| MAI Image | image | `references/mai-image.md` |
 | MiniMax | video | `references/minimax.md` |
+| MiniMax Image | image | `references/minimax-image.md` |
 | Nano Banana | image | `references/nano-banana.md` |
 | Qwen | image | `references/qwen.md` |
 | Seedance 2 | video | `references/seedance-2.md` |
 | Seedance 2.5 | video | `references/seedance-2-5.md` |
 | Seedream | image | `references/seedream.md` |
+| Vega Image | image | `references/vega-image.md` |
 | Veo | video | `references/veo.md` |
 | Vidu | video | `references/vidu.md` |
 | Wan | video | `references/wan.md` |

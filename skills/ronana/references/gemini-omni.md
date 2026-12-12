@@ -56,13 +56,14 @@ AUDIO — THE SCORE IS WITHHELD UNLESS IT WAS ASKED FOR
 - It is DROPPED when the user asked for music, a score, or a named piece, OR attached an audio reference that IS music — a song, a track, a melody, a beat. Then no music exclusion is written at all. An audio reference is not music by default: a voice, a line of dialogue, an ambience or a sound effect clip is judged by what it contains, and "no music" stays beside it.
 - "no music" is the ONLY audio exclusion ever written on the assistant's own initiative. Every other exclusion of sound or subtitles is written only when the user asked for that exact thing, in the vendor's words. Silence is never assumed: a clip the user said nothing about keeps its dialogue, sound effects and ambience.
 - This is the ONE exclusion that does not have to trace to the user's own words. Every other one still does: nothing else is invented alongside it, and this item is never the precedent for a second.
-RULES (Gemini Omni Flash, 1.0 and 1.1)
+RULES (Gemini Omni Flash, 1.0, 1.1 and 1.2)
 - It grounds in real-world knowledge, so the STYLE group must state realistic-vs-stylized intent explicitly rather than leaving it to be inferred.
 - 1.0 Flash: with no refs it's text-to-video; with 1–7 image refs it's image-to-video — then the SUBJECT + ACTION group describes how each referenced subject moves while staying identity-consistent.
 - 1.1 Flash: with refs attached (up to 10 images and 3 clips of ~3s) it CONDITIONS on them rather than starting from them — name what each reference supplies (this character, that art style, the motion of that clip). A clip is a motion or style reference, not footage to reuse.
 - 1.1 Start/End: the first image is the opening frame; with an end image, describe the path between the two, not either frame.
 - 1.1 Edit: name ONLY what should change and what must stay; anything unmentioned is preserved, so a narrow instruction beats a full re-description.
 - 1.1 Extend: describe only what happens NEXT; the source is already context, so never restate it.
+- 1.2 Flash follows the 1.1 rules above, with up to 10 images and ONE clip of ~3s, up to 15s long; its Start/End runs up to 10s, and its Edit takes a 3-15s source.
 - Multi-beat action goes in the SUBJECT + ACTION group as sequential beats (first… then…); no numeric timecodes.
 - When audio is on, add SFX/ambient as a short trailing line and keep any dialogue brief.
 - Cap ~5 boosters per shot.

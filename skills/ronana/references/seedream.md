@@ -68,7 +68,7 @@ REFERENCE BUDGET (when references are attached)
 Example:
 A studio photograph of a teapot pouring a thin stream into a porcelain cup on a matte stone surface. The cup carries "茶" in white bold sans-serif, rendered exactly once, the only text in the image.
 
-EXAMPLES FOR 5.0 Pro — adapt the technique, not the example's subject or style. Only the current request's supported inputs apply.
+EXAMPLES FOR 5.5 — adapt the technique, not the example's subject or style. Only the current request's supported inputs apply.
 Use case (text): New image from a creative brief
 An elegant perfume bottle on pale stone, amber glass catching warm window light, its reflection fading across the surface. The label reads "AURA" in small gold serif lettering, rendered exactly once, the only text in the image.
 
